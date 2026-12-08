@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T12:49:20+08:00",
+  "updated_at": "2026-12-08T16:46:18+08:00",
   "status": "ok",
-  "fetched_count": 13,
+  "fetched_count": 32,
   "items": [
     {
       "id": "official-2027-full",
@@ -431,6 +431,36 @@
       "category": "official",
       "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
       "url": "https://yanzhao.bjut.edu.cn/info/1025/18215.htm",
+      "verified": false
+    },
+    {
+      "id": "b3c7bfe15cafdb5dd9",
+      "title": "12-07 2026 北京工业大学 2027年“少数民族高层次骨干人才计划”工程类专业学位博士研究生招生工作管理办法",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1709/18225.htm",
+      "verified": false
+    },
+    {
+      "id": "c8bb8b2008c57e7100",
+      "title": "12-07 2026 北京工业大学2027年工程类专业学位博士研究生招生章程",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1709/18222.htm",
+      "verified": false
+    },
+    {
+      "id": "6ab9d0111d5b42400e",
+      "title": "12-07 2026 北京工业大学2027年学术学位博士研究生招生章程",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
       "verified": false
     },
     {
