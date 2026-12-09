@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T16:46:18+08:00",
+  "updated_at": "2026-12-09T16:08:47+08:00",
   "status": "ok",
-  "fetched_count": 32,
+  "fetched_count": 34,
   "items": [
     {
       "id": "official-2027-full",
@@ -461,6 +461,36 @@
       "category": "official",
       "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
       "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
+      "verified": false
+    },
+    {
+      "id": "ab7256c7223fdddf50",
+      "title": "12-08 2026 北京工业大学2027年研究生招生考试自命题科目答题纸条形码粘贴说明",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1025/18227.htm",
+      "verified": false
+    },
+    {
+      "id": "cefeb9a6b4287c439d",
+      "title": "12-07 2026 【专博目录】北京工业大学2027年全日制工程类专业学位博士研究生招生目录",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1710/18224.htm",
+      "verified": false
+    },
+    {
+      "id": "51d15fd792dea825eb",
+      "title": "12-07 2026 【学博目录】北京工业大学2027年全日制学术学位博士研究生招生目录",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1710/18223.htm",
       "verified": false
     },
     {
