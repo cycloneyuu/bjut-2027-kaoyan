@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T16:08:47+08:00",
+  "updated_at": "2026-12-10T19:43:07+08:00",
   "status": "ok",
-  "fetched_count": 34,
+  "fetched_count": 42,
   "items": [
     {
       "id": "official-2027-full",
@@ -39,7 +39,7 @@
       "published": "",
       "source": "yanzhao.bjut.edu.cn",
       "category": "official",
-      "summary": "北京工业大学2027年推荐免试攻读研究生拟录取名单公示 招生类型学院代码学院名称专业代码专业名称学生姓名证件号码备注硕士011经济与管理学院020200应用经济学*悦110************029硕士011经济与管理学...",
+      "summary": "选择北京工业大学（10005）招生单位的各位考生：2027年全国硕士研究生招生考试网上报名2026年10月24日22:00截至。 为确保各位考生能够顺利完成考试... 选择北京工业大学（1105）报考点的各位考生：2027年全国硕士研究生招生考试网上报名2026年10月24日22:00截至。 为确保各位考生能够顺利完成考试，我......",
       "url": "https://yanzhao.bjut.edu.cn/",
       "verified": false
     },
@@ -491,6 +491,16 @@
       "category": "official",
       "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
       "url": "https://yanzhao.bjut.edu.cn/info/1710/18223.htm",
+      "verified": false
+    },
+    {
+      "id": "5baf6c91755246a146",
+      "title": "12-10 2026 【报考点】2027年全国硕士研究生招生考试（初试）北京工业大学考点（1105）考生须知",
+      "published": "",
+      "source": "北工大官方网页",
+      "category": "official",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
+      "url": "https://yanzhao.bjut.edu.cn/info/1025/18230.htm",
       "verified": false
     },
     {
