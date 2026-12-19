@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T10:53:11+08:00",
+  "updated_at": "2026-12-19T10:49:42+08:00",
   "status": "ok",
-  "fetched_count": 50,
+  "fetched_count": 32,
   "items": [
     {
       "id": "official-2027-full",
@@ -455,11 +455,11 @@
     },
     {
       "id": "6ab9d0111d5b42400e",
-      "title": "北京工业大学2027年学术学位博士研究生招生章程",
+      "title": "12-07 2026 北京工业大学2027年学术学位博士研究生招生章程",
       "published": "",
-      "source": "yanzhao.bjut.edu.cn",
+      "source": "北工大官方网页",
       "category": "official",
-      "summary": "北京工业大学（Beijing University Of Technology）始建于1960年，是国家“双一流”建设高校、“211工程”重点建设高校，秉持根植北京、服务首都、科技报国、争创一流的办学定位，着力培育拔尖创新人才，支撑国家与首都高质量发展。",
+      "summary": "官方网页索引：请点击原文核对适用年份、专业和发布日期。",
       "url": "https://yanzhao.bjut.edu.cn/info/1709/18221.htm",
       "verified": false
     },
