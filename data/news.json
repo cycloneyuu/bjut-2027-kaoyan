@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T11:59:13+08:00",
+  "updated_at": "2027-01-01T12:15:03+08:00",
   "status": "ok",
-  "fetched_count": 33,
+  "fetched_count": 51,
   "items": [
     {
       "id": "official-2027-full",
@@ -519,7 +519,7 @@
       "published": "",
       "source": "yanzhao.bjut.edu.cn",
       "category": "official",
-      "summary": "北京工业大学各学院2027年博士研究生招生考试申请考核制实施细则（含学术学位、工程类专业学位）（陆续发布）",
+      "summary": "北京工业大学各学院2027年博士研究生招生考试申请考核制实施细则（含学术学位、工程类专业学位）",
       "url": "https://yanzhao.bjut.edu.cn/bszs.htm",
       "verified": false
     },
